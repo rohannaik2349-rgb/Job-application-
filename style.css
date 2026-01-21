@@ -1,0 +1,82 @@
+.{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+h1{
+    color: rgb(20, 20, 20);
+}
+
+body{
+    background-color:antiquewhite;
+}
+.container{
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.apply_box{
+    max-width: 600px;
+    padding: 20px;
+    background-color:rgb(126, 140, 152);
+    margin: 0 auto;
+    border-radius: 10px;
+    margin-top: 50px;
+    box-shadow: 4px 3px 5px rgb(169, 168, 168);
+}
+
+.title_small{
+    font-size: 20px;
+}
+
+.form_cantainer{
+
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.form_control{
+    display:flex;
+    flex-direction: column;
+
+
+}
+
+label{
+    font-size: 15px;
+    margin-bottom: 9px;
+}
+
+input, select, textarea{
+    padding: 6px 10px;
+    border: 1px solid black;
+    border-radius: 4px;
+    font-size: 16px;
+}
+input:focus{
+    outline-color: red;
+}
+
+.button_container{
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 20px;
+
+}
+
+button{
+    padding: 5px 10px;
+    margin: 1px;
+    background-color: rgba(175, 9, 9, 0.932);
+    border: transparent solid 2px;
+    border-radius: 4px;
+    margin-top: 9px;
+    cursor:pointer;
+    transition: 0.3s ease-in;
+}
+
+button:hover{
+    background-color:blanchedalmond;
+    transition: 0.3s ease-out;
+}
